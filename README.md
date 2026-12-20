@@ -4,7 +4,7 @@
 
 <h1>LastWave for iOS</h1>
 
-**A YouTube Music client for iPhone and iPad, built with Flutter. Lossless addons, synced lyrics and more.**
+**A YouTube Music client for iPhone and iPad, built with Flutter. Lossless addons, synced lyrics and more :)
 
 <br/>
 
